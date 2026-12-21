@@ -1,40 +1,40 @@
 Blocksmith build summary
-Finished: 2026-12-21 04:10:03 UTC in 45s
-Sources: 43 ok, 1 empty, 0 failed of 44 configured
+Finished: 2026-12-21 20:51:07 UTC in 38s
+Sources: 44 ok, 0 empty, 0 failed of 44 configured
 
-  small.txt        329,299 entries      6.7 MB
-  medium.txt       442,664 entries      8.6 MB
-  large.txt      1,570,098 entries     27.7 MB
+  small.txt        347,271 entries      6.9 MB
+  medium.txt       456,464 entries      8.8 MB
+  large.txt      1,584,429 entries     28.2 MB
   tlds.txt             283 entries      0.0 MB
-  adguard-small.txt   492,070 entries     11.1 MB
-  adguard-medium.txt   839,996 entries     19.1 MB
-  adguard-large.txt 2,618,622 entries     55.8 MB
+  adguard-small.txt   514,711 entries     11.5 MB
+  adguard-medium.txt   862,765 entries     19.6 MB
+  adguard-large.txt 2,763,830 entries     58.9 MB
   adguard-tlds.txt       454 entries      0.0 MB
   whole-TLD blocks in tlds.txt: 283 (cannot be plain domains)
 
 Per-source (entries after syntax conversion and validation):
-  [ ] large  adblock   905,707  HaGeZi's Threat Intelligence Feeds - a serious security  
+  [ ] large  adblock   879,370  HaGeZi's Threat Intelligence Feeds - a serious security  
   [ ] medium adblock        97  HaGeZi's Apple Tracker - blocks built-in trackers from d 
   [ ] medium adblock       374  HaGeZi's Amazon Tracker - blocks built-in trackers from  
   [ ] medium adblock       541  HaGeZi's TikTok Tracker - blocks built-in trackers from  
   [ ] medium adblock       401  HaGeZi's Microsoft Tracker - blocks built-in trackers fr 
   [ ] medium adblock       147  HaGeZi's Huawei Tracker - blocks built-in trackers from  
-  [ ] medium adblock    72,027  HaGeZi's Pop-Up Ads - stops annoying and malicious pop-u 
-  [ ] medium adblock     9,657  HaGeZi's Fake - blocks scams, traps, and fake sites!     
+  [ ] medium adblock    72,142  HaGeZi's Pop-Up Ads - stops annoying and malicious pop-u 
+  [ ] medium adblock     9,669  HaGeZi's Fake - blocks scams, traps, and fake sites!     
   [ ] small  adblock     3,562  Peter Lowe's Blocklist                                   
   [ ] medium hosts       6,540  AdAway Default Blocklist                                 
-  [ ] small  adblock   179,447  HaGeZi's Normal Blocklist                                
+  [ ] small  adblock   201,821  HaGeZi's Normal Blocklist                                
   [ ] medium adblock       138  Perflyst and Dandelion Sprout's Smart-TV Blocklist       
   [ ] medium hosts      13,107  Dan Pollock's List                                       
-  [ ] large  adblock   216,663  OISD Blocklist Big                                       
-  [ ] small  adblock    69,007  OISD Blocklist Small                                     
+  [ ] large  adblock   216,843  OISD Blocklist Big                                       
+  [ ] small  adblock    69,069  OISD Blocklist Small                                     
   [ ] medium hosts      91,943  Steven Black's List                                      
-  [ ] small  adblock   207,016  AdGuard DNS filter                                       
+  [ ] small  adblock   207,261  AdGuard DNS filter                                       
   [ ] medium hosts         347  WindowsSpyBlocker - Hosts spy rules                      
   [ ] large  adblock   258,762  1Hosts (Xtra)                                            
   [ ] large  domains    75,991  raw.githubusercontent.com/RooneyMcNibNug/pihole-stuf     
   [ ] large  adblock       917  AWAvenue Ads Rule                                        
-  [ ] large  adblock   294,481  HaGeZi's Ultimate Blocklist                              
+  [ ] large  adblock   293,831  HaGeZi's Ultimate Blocklist                              
   [ ] medium adblock   102,203  1Hosts (Lite)                                            
   [ ] medium adblock       194  HaGeZi's Samsung Tracker Blocklist                       
   [ ] large  adblock       444  Dandelion Sprout's Anti Push Notifications               
@@ -42,21 +42,18 @@ Per-source (entries after syntax conversion and validation):
   [ ] large  adblock     1,427  ShadowWhisperer's Dating List                            
   [ ] small  adblock    11,493  Dandelion Sprout's Anti-Malware List                     
   [ ] large  adblock        12  Dandelion Sprout's Game Console Adblock List             
-  [!] large  domains         0  Phishing Army                                            
+  [ ] large  domains   149,154  Phishing Army                                            
   [ ] large  adblock     1,620  No Google                                                
-  [ ] large  adblock     1,324  HaGeZi's Badware Hoster Blocklist                        
-  [ ] small  adblock     2,744  Malicious URL Blocklist (URLHaus)                        
-  [ ] large  adblock    15,391  HaGeZi's Encrypted DNS/VPN/TOR/Proxy Bypass              
+  [ ] large  adblock     1,323  HaGeZi's Badware Hoster Blocklist                        
+  [ ] small  adblock     2,762  Malicious URL Blocklist (URLHaus)                        
+  [ ] large  adblock    15,398  HaGeZi's Encrypted DNS/VPN/TOR/Proxy Bypass              
   [ ] large  tld           283  HaGeZi's The World's Most Abused TLDs                    
   [ ] medium hosts         311  NoCoin Filter List                                       
   [ ] large  adblock     1,726  Ukrainian Security Filter                                
   [ ] small  domains       929  Stalkerware Indicators List                              
-  [ ] small  adblock    15,354  Phishing URL Blocklist (PhishTank and OpenPhish)         
-  [ ] medium adblock       905  Scam Blocklist by DurableNapkin                          
+  [ ] small  adblock    15,270  Phishing URL Blocklist (PhishTank and OpenPhish)         
+  [ ] medium adblock       906  Scam Blocklist by DurableNapkin                          
   [ ] medium hosts      13,415  The Big List of Hacked Malware Web Sites                 
   [ ] large  adblock     1,404  HaGeZi's DynDNS Blocklist                                
   [ ] medium adblock     3,180  uBlock₀ filters – Badware risks                          
   [ ] medium adblock    27,221  ShadowWhisperer's Malware List                           
-
-Warnings (1):
-  source contributed nothing: Phishing Army (domains)
