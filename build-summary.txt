@@ -1,14 +1,14 @@
 Blocksmith build summary
-Finished: 2026-12-31 05:10:51 UTC in 37s
+Finished: 2026-12-31 19:33:49 UTC in 44s
 Sources: 44 ok, 0 empty, 0 failed of 44 configured
 
-  small.txt        345,925 entries      6.9 MB
-  medium.txt       454,496 entries      8.8 MB
-  large.txt      1,581,773 entries     28.1 MB
+  small.txt        346,187 entries      6.9 MB
+  medium.txt       455,032 entries      8.8 MB
+  large.txt      1,581,829 entries     28.1 MB
   tlds.txt             283 entries      0.0 MB
-  adguard-small.txt   516,063 entries     11.6 MB
-  adguard-medium.txt   859,727 entries     19.5 MB
-  adguard-large.txt 2,761,176 entries     58.7 MB
+  adguard-small.txt   516,534 entries     11.6 MB
+  adguard-medium.txt   860,753 entries     19.5 MB
+  adguard-large.txt 2,762,385 entries     58.8 MB
   adguard-tlds.txt       454 entries      0.0 MB
   whole-TLD blocks in tlds.txt: 283 (cannot be plain domains)
 
@@ -26,10 +26,10 @@ Per-source (entries after syntax conversion and validation):
   [ ] small  adblock   197,263  HaGeZi's Normal Blocklist                                
   [ ] medium adblock       138  Perflyst and Dandelion Sprout's Smart-TV Blocklist       
   [ ] medium hosts      13,105  Dan Pollock's List                                       
-  [ ] large  adblock   220,583  OISD Blocklist Big                                       
-  [ ] small  adblock    71,277  OISD Blocklist Small                                     
-  [ ] medium hosts      85,333  Steven Black's List                                      
-  [ ] small  adblock   211,823  AdGuard DNS filter                                       
+  [ ] large  adblock   220,630  OISD Blocklist Big                                       
+  [ ] small  adblock    71,485  OISD Blocklist Small                                     
+  [ ] medium hosts      85,889  Steven Black's List                                      
+  [ ] small  adblock   212,068  AdGuard DNS filter                                       
   [ ] medium hosts         347  WindowsSpyBlocker - Hosts spy rules                      
   [ ] large  adblock   258,762  1Hosts (Xtra)                                            
   [ ] large  domains    75,999  raw.githubusercontent.com/RooneyMcNibNug/pihole-stuf     
@@ -42,17 +42,17 @@ Per-source (entries after syntax conversion and validation):
   [ ] large  adblock     1,427  ShadowWhisperer's Dating List                            
   [ ] small  adblock    11,493  Dandelion Sprout's Anti-Malware List                     
   [ ] large  adblock        12  Dandelion Sprout's Game Console Adblock List             
-  [ ] large  domains   146,817  Phishing Army                                            
+  [ ] large  domains   146,956  Phishing Army                                            
   [ ] large  adblock     1,620  No Google                                                
   [ ] large  adblock     1,317  HaGeZi's Badware Hoster Blocklist                        
-  [ ] small  adblock     3,105  Malicious URL Blocklist (URLHaus)                        
+  [ ] small  adblock     3,147  Malicious URL Blocklist (URLHaus)                        
   [ ] large  adblock    15,379  HaGeZi's Encrypted DNS/VPN/TOR/Proxy Bypass              
   [ ] large  tld           283  HaGeZi's The World's Most Abused TLDs                    
   [ ] medium hosts         311  NoCoin Filter List                                       
   [ ] large  adblock     1,726  Ukrainian Security Filter                                
   [ ] small  domains       929  Stalkerware Indicators List                              
-  [ ] small  adblock    14,074  Phishing URL Blocklist (PhishTank and OpenPhish)         
-  [ ] medium adblock       907  Scam Blocklist by DurableNapkin                          
+  [ ] small  adblock    14,050  Phishing URL Blocklist (PhishTank and OpenPhish)         
+  [ ] medium adblock       906  Scam Blocklist by DurableNapkin                          
   [ ] medium hosts      13,415  The Big List of Hacked Malware Web Sites                 
   [ ] large  adblock     1,405  HaGeZi's DynDNS Blocklist                                
   [ ] medium adblock     3,240  uBlock₀ filters – Badware risks                          
